@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumark — Android UI/UX Redesign Mockups</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="page-header">
+  <h1><span class="accent">Lumark</span> — Android UI/UX Redesign</h1>
+  <p>High-fidelity mockups · Material 3 · Light &amp; Dark themes · RTL-ready</p>
+  <nav>
+    <a href="screens-core.html">Core Screens</a>
+    <a href="screens-tools.html">Reading Tools</a>
+    <a href="screens-dialogs.html">Dialogs &amp; Settings</a>
+    <a href="#design-system">Design System</a>
+  </nav>
+</header>
+
+<h2 class="section-title" id="design-system"><span class="material-symbols-outlined">palette</span>Design System</h2>
+
+<div class="color-grid">
+  <div class="color-card">
+    <h3 class="dark-h">Dark Theme</h3>
+    <div class="color-row"><div class="color-swatch" style="background:#121212;border:1px solid #3A3A3A;"></div><span>Background #121212</span></div>
+    <div class="color-row"><div class="color-swatch" style="background:#1E1E1E;"></div><span>Surface #1E1E1E</span></div>
+    <div class="color-row"><div class="color-swatch" style="background:#2A2A2A;"></div><span>Surface Variant #2A2A2A</span></div>
+    <div class="color-row"><div class="color-swatch" style="background:#2DD4BF;"></div><span>Primary #2DD4BF</span></div>
+    <div class="color-row"><div class="color-swatch" style="background:#134E4A;"></div><span>Primary Container #134E4A</span></div>
+    <div class="color-row"><div class="color-swatch" style="background:#E8E8E8;"></div><span>On Background #E8E8E8</span></div>
+    <div class="color-row"><div class="color-swatch" style="background:#A0A0A0;"></div><span>On Surface Variant #A0A0A0</span></div>
+  </div>
+  <div class="color-card light-card">
+    <h3 class="light-h">Light Theme</h3>
+    <div class="color-row"><div class="color-swatch" style="background:#FAFAFA;border:1px solid #E0E0E0;"></div><span style="color:#1A1A1A;">Background #FAFAFA</span></div>
+    <div class="color-row"><div class="color-swatch" style="background:#FFFFFF;border:1px solid #E0E0E0;"></div><span style="color:#1A1A1A;">Surface #FFFFFF</span></div>
+    <div class="color-row"><div class="color-swatch" style="background:#F0F0F0;"></div><span style="color:#1A1A1A;">Surface Variant #F0F0F0</span></div>
+    <div class="color-row"><div class="color-swatch" style="background:#14B8A6;"></div><span style="color:#1A1A1A;">Primary #14B8A6</span></div>
+    <div class="color-row"><div class="color-swatch" style="background:#CCFBF1;"></div><span style="color:#1A1A1A;">Primary Container #CCFBF1</span></div>
+    <div class="color-row"><div class="color-swatch" style="background:#1A1A1A;"></div><span style="color:#1A1A1A;">On Background #1A1A1A</span></div>
+    <div class="color-row"><div class="color-swatch" style="background:#5A5A5A;"></div><span style="color:#1A1A1A;">On Surface Variant #5A5A5A</span></div>
+  </div>
+</div>
+
+<div class="ds-card">
+  <h3>Typography Scale</h3>
+  <div class="type-row">
+    <span style="font-size:28px;font-weight:700;">Display / 28sp / Bold</span>
+    <span style="font-size:22px;font-weight:600;">Headline / 22sp / SemiBold</span>
+    <span style="font-size:16px;font-weight:600;">Title / 16sp / SemiBold</span>
+    <span style="font-size:14px;">Body / 14sp / Regular</span>
+    <span style="font-size:12px;color:var(--dark-text-variant);">Label / 12sp / Medium</span>
+    <code style="font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--turquoise-bright);">Code / 14sp / JetBrains Mono</code>
+  </div>
+</div>
+
+<div class="ds-card">
+  <h3>Spacing System (4dp grid)</h3>
+  <div class="space-row">
+    <div><div class="space-bar" style="width:4px;"></div>4dp</div>
+    <div><div class="space-bar" style="width:8px;"></div>8dp</div>
+    <div><div class="space-bar" style="width:12px;"></div>12dp</div>
+    <div><div class="space-bar" style="width:16px;"></div>16dp</div>
+    <div><div class="space-bar" style="width:24px;"></div>24dp</div>
+    <div><div class="space-bar" style="width:32px;"></div>32dp</div>
+  </div>
+</div>
+
+<div class="ds-card">
+  <h3>Key metrics</h3>
+  <div class="type-row" style="font-size:14px;line-height:1.8;">
+    <span><strong style="color:var(--turquoise-bright);">Header:</strong> 56dp · icon-only · no logo/filename</span>
+    <span><strong style="color:var(--turquoise-bright);">Tab switcher:</strong> header badge icon → full-screen card overview</span>
+    <span><strong style="color:var(--turquoise-bright);">Floating toolbar:</strong> removed (+56dp reading space)</span>
+    <span><strong style="color:var(--turquoise-bright);">Tab strip:</strong> removed (+48dp reading space)</span>
+    <span><strong style="color:var(--turquoise-bright);">Touch targets:</strong> 48×48dp minimum</span>
+    <span><strong style="color:var(--turquoise-bright);">Zoom:</strong> pinch 50%–300%, double-tap toggle</span>
+    <span><strong style="color:var(--turquoise-bright);">Net gain:</strong> ~112–136dp more reading space</span>
+  </div>
+</div>
+
+<footer class="page-footer">
+  Lumark Android UI/UX Redesign · Material 3 · Turquoise accent preserved · RTL-ready
+</footer>
+
+</body>
+</html>
